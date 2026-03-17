@@ -1,0 +1,43 @@
+# --- Python & Conda ---
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.sav
+*.log
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- VS Code ---
+.vscode/
+.history/
+
+# --- Build / Packaging ---
+build/
+dist/
+*.egg-info/
+
+# --- Data Files (if large/private) ---
+data/
+*.csv
+
+# --- Environment Files ---
+.conda_env/
+*.yaml
+*.yml
+
+# --- Tableau / Power BI files ---
+*.twbx
+*.pbix
+
+# --- Others ---
+*.bak
+*.tmp
